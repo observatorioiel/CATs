@@ -1,0 +1,13 @@
+# ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# dados gerados pelo pipeline (não versionar CSVs de dados)
+downloads/
+rejeitados/
+saida/
+
+# variáveis de ambiente (caso adicione credenciais futuramente)
+.env
